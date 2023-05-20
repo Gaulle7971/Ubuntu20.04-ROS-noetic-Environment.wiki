@@ -30,6 +30,10 @@ Welcome to the Ubuntu20.04-ROS-noetic-Environment wiki!
 
 【7】后续配置ROS，ubuntu2004对应noetic版本；1804对应melodic版本
 	https://blog.csdn.net/qq_44339029/article/details/120579608?ops_request_misc=%257B%2522request%255Fid%2522%253A%2522168456383016800182733393%2522%252C%2522scm%2522%253A%252220140713.130102334..%2522%257D&request_id=168456383016800182733393&biz_id=0&utm_medium=distribute.pc_search_result.none-task-blog-2~all~top_positive~default-1-120579608-null-null.142^v87^control_2,239^v2^insert_chatgpt&utm_term=ubuntu20.04%E5%AE%89%E8%A3%85ros&spm=1018.2226.3001.4187
-	roscore
+        
+        其中rosdep update采用本地下载包的方式：
+	https://blog.csdn.net/qq_31329259/article/details/121269507
+	
+    roscore
 	rosrun turtlesim turtlesim_node
 	rosrun turtlesim tutle_tel
